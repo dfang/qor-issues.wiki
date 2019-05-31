@@ -26,4 +26,7 @@
 
 old@version 可以去go.mod 中 copy
 
+测试:
 
+试着删除vendor 中qor/admin/views/index.tmpl 文件中的 qor-page__header， 看看效果， 列表页面里 actions 那一行是不是没了  
+或者删除layout.tmpl 中的内容， 刷新页面 看看效果
