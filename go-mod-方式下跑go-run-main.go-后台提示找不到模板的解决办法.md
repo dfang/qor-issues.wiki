@@ -21,7 +21,7 @@ go mod tidy
 原因在于 https://github.com/qor/admin/blob/master/admin.go#L102
 
 
-related issues:
+### related issues:
 
 -  https://github.com/golang/go/issues/32384  
 - [Fix template not found](https://github.com/dfang/qor-issues/wiki/%E5%BC%80%E5%8F%91%E4%B8%AD%E5%BF%AB%E9%80%9F%E4%BF%AE%E5%A4%8Dbug-%E6%88%96-%E5%9C%A8%E4%BE%9D%E8%B5%96%E4%B8%AD%E8%BE%93%E5%87%BA%E6%97%A5%E5%BF%97)
