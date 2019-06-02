@@ -1,10 +1,13 @@
 因为qor是在go mod 出来之前就开发了的， 目前对go mod 的支持不太好。
 
 测试方法:
+
 ```
 go mod init
 go mod tidy
-删掉 $GOPATH/src/github.com/qor
+
+删掉 $GOPATH/src/github.com/qor， 如果不删掉 go run main.go 进/admin 是没有问题的 但是用了go mod，线上是没有这个文件夹的
+
 浏览器打开 http://localhost:7000/admin
 
 ```
@@ -18,9 +21,9 @@ go mod tidy
 原因在于 https://github.com/qor/admin/blob/master/admin.go#L102
 
 
-issues:
+related issues:
 
-https://github.com/golang/go/issues/32384
+-  https://github.com/golang/go/issues/32384  
 - [Fix template not found](https://github.com/dfang/qor-issues/wiki/%E5%BC%80%E5%8F%91%E4%B8%AD%E5%BF%AB%E9%80%9F%E4%BF%AE%E5%A4%8Dbug-%E6%88%96-%E5%9C%A8%E4%BE%9D%E8%B5%96%E4%B8%AD%E8%BE%93%E5%87%BA%E6%97%A5%E5%BF%97)
 
 
